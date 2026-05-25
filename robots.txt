@@ -1,0 +1,6 @@
+License: https://alexzeecomedy.com/rsl.xml
+
+User-agent: *
+Disallow:
+
+Sitemap: https://alexzeecomedy.com/sitemap.xml

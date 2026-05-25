@@ -1,0 +1,44 @@
+{
+  "name": "Alex Zee Comedy",
+  "short_name": "Alex Zee",
+  "description": "The official website of stand-up comedian Alex Zee.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#282A36",
+  "theme_color": "#50FA7B",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "/assets/artwork/cheekyzee.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48 32x32 16x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Contact",
+      "url": "/pages/contact"
+    },
+    {
+      "name": "Tip",
+      "url": "/pages/tip"
+    },
+    {
+      "name": "Tour",
+      "url": "/pages/tour/"
+    },
+    {
+      "name": "Blog",
+      "url": "/pages/blog/"
+    },
+    {
+      "name": "Notes",
+      "url": "/pages/notes/"
+    }
+  ]
+}

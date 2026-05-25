@@ -1,0 +1,25 @@
+/* TEAM */
+
+        Webmaster: Alex Zee
+        Email: alex [at] alexzeecomedy.com
+        Site: alexzeecomedy.com
+        Twitter: @alexzeecomedy
+        Location: Huntsville, Alabama
+
+/* THANKS */
+
+        Gnat
+        Mom
+        Jon
+
+/* SITE */
+
+        Last update: 2025/08/20
+        Standards: HTML5, CSS3, SVG, JS
+        IDE: VSCodium
+        Doctype: HTML5
+        Language: English
+
+/* CAREER */
+
+        Available for booking at alex@alexzeecomedy.com
